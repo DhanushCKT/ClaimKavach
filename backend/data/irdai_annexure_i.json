@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "version": "2026.11",
+    "source": "IRDAI Published Health Insurance Standardization & Proportionate Deduction Circulars",
+    "circulars": {
+      "standardization_2019": {
+        "circular_number": "IRDAI/HLT/REG/CIR/76/09/2019",
+        "date": "2019-09-27",
+        "title": "Modification Guidelines on Standardization in Health Insurance (Annexure I)"
+      },
+      "proportionate_2020": {
+        "circular_number": "IRDAI/HLT/REG/CIR/151/06/2020",
+        "date": "2020-06-11",
+        "title": "Norms on Proportionate Deductions in Health Insurance Claims"
+      }
+    }
+  },
+  "proportionate_exempt_categories": [
+    "icu",
+    "pharmacy_medicines",
+    "medical_implants",
+    "diagnostics_labs",
+    "fixed_package"
+  ],
+  "subsumed_hospital_categories": {
+    "subsumed_room_list2": {
+      "list_name": "Annexure I — List II",
+      "subsumed_into": "Room & Boarding Charges",
+      "circular_ref": "IRDAI/HLT/REG/CIR/76/09/2019",
+      "item_count_in_circular": 37,
+      "keywords": [
+        "admission kit",
+        "file opening",
+        "housekeeping",
+        "hygiene",
+        "linen",
+        "dietician",
+        "water bottle",
+        "attendant pass",
+        "bio-medical waste",
+        "biomedical waste",
+        "oxygen mask",
+        "ward utility",
+        "sanitation",
+        "room freshener"
+      ]
+    },
+    "subsumed_procedure_list3": {
+      "list_name": "Annexure I — List III",
+      "subsumed_into": "Procedure / OT Charges",
+      "circular_ref": "IRDAI/HLT/REG/CIR/76/09/2019",
+      "item_count_in_circular": 23,
+      "keywords": [
+        "surgical blade",
+        "cotton",
+        "gauze",
+        "bandage",
+        "surgical tape",
+        "micropore",
+        "betadine",
+        "scrub",
+        "drape",
+        "skin prep",
+        "suture needle",
+        "dressing pack",
+        "apron ot"
+      ]
+    },
+    "subsumed_treatment_list4": {
+      "list_name": "Annexure I — List IV",
+      "subsumed_into": "Cost of Treatment Overheads",
+      "circular_ref": "IRDAI/HLT/REG/CIR/76/09/2019",
+      "item_count_in_circular": 18,
+      "keywords": [
+        "registration",
+        "mrd",
+        "medical record",
+        "documentation",
+        "discharge summary fee",
+        "admin charge",
+        "administrative",
+        "case sheet",
+        "admission charge"
+      ]
+    }
+  },
+  "list1_optional_consumables": {
+    "list_name": "Annexure I — List I",
+    "circular_ref": "IRDAI/HLT/REG/CIR/76/09/2019",
+    "item_count_in_circular": 68,
+    "payable_when_rider_active": true,
+    "keywords": [
+      "gloves",
+      "ppe",
+      "syringe",
+      "mask",
+      "sanitiser",
+      "sanitizer",
+      "diaper",
+      "tissue",
+      "thermometer",
+      "shoe cover",
+      "cap",
+      "apron",
+      "bedpan",
+      "nebulizer kit"
+    ]
+  }
+}

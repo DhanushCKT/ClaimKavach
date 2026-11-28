@@ -1,0 +1,8 @@
+{
+  "name": "ClaimKavach",
+  "description": "Hospital Bill & Health Insurance Claim Auditor for Indian families — decodes TPA claim deductions against health insurance policies using IRDAI Annexure I rules, human verification gates, regional voice briefs, and dispute evidence kits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
